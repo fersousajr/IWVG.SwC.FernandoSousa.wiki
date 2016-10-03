@@ -1,4 +1,4 @@
-**Descripción del proyecto**
+## **Descripción del proyecto**
 
 Se parte de un proyecto ya desarrollado, y se pretende realizar una ampliación del mismo.
 
