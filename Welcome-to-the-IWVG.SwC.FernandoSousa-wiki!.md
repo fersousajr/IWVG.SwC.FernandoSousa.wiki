@@ -1,18 +1,16 @@
-Welcome to the IWVG.SwC.FernandoSousa wiki!
-
 **Feature #01**
 
 Esta mejora se realizará en la clase **DecimalCollection ** 
 Consistirá en la implementación de un método que devuelva la media ponderada de los números decimales que componen en ese momento la colección.
 Una vez terminada la mejora, se deberá comprobar que pasa todos las pruebas suministradas (clase DecimalCollectionTest)
 
-Feature#02
+**Feature#02**
 
 Esta mejora se realizará en la **clase Point** 
 Modificar las coordenadas: Esta mejora debe incluir los métodos necesarios para permitir modificar los valores iniciales de las coordenadas de un punto, esto con sus respectivas pruebas unitarias.
 Una vez terminada la mejora, se deberá comprobar que pasa todos las pruebas suministradas (clase PointTest)
 
-Feature#03
+**Feature#03**
 
 Esta mejora se realizará en la **clase Fraction** 
 Calcular si una fracción es Propia: Crear un método que permita calcular si una fracción es propia, esto con sus respectivas pruebas unitarias.
