@@ -12,7 +12,7 @@ En la actualidad, el proyecto consta de cuatro clases:
 
 **Fraction**, maneja fracciones matemáticas
 
-**Mejoras a realizar**
+## **Mejoras a realizar**
 
 **Feature #01**
 
