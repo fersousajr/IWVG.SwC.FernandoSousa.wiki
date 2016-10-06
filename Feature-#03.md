@@ -1,1 +1,2 @@
-3
+Esta mejora se realizará en la clase **Fraction** Calcular si una fracción es Propia: Crear un método que permita calcular si una fracción es propia, esto con sus respectivas pruebas unitarias. Calcular si una fracción es Impropia: Crear un método que permita calcular si una fracción es impropia, esto con sus respectivas pruebas unitarias. Nota: • Las fracciones impropias son aquellas que su numerador es mayor o igual que el denominador. • Las fracciones propias son aquellas cuyo numerador es menor que el denominador Una vez terminada la mejora, se deberá comprobar que pasa todos las pruebas suministradas (clase **FractionTest**).
+
