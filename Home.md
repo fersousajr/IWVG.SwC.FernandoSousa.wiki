@@ -16,7 +16,9 @@ En la actualidad, el proyecto consta de cuatro clases:
 ## **Mejoras a realizar**
 
 **[Feature #01](https://github.com/fersousajr/IWVG.SwC.FernandoSousa/wiki/Feature%2301)**
+
 **[Feature #02](https://github.com/fersousajr/IWVG.SwC.FernandoSousa/wiki/Feature-%2302)**
+
 **Feature #03**
 **Feature #04**
 **Feature #05**
