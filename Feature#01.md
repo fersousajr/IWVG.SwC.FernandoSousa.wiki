@@ -1,1 +1,1 @@
-1
+Esta mejora se realizará en la clase **DecimalCollection **Consistirá en la implementación de un método que devuelva la media ponderada de los números decimales que componen en ese momento la colección. Una vez terminada la mejora, se deberá comprobar que pasa todos las pruebas suministradas (clase **DecimalCollectionTest**)
