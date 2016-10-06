@@ -1,1 +1,1 @@
-6
+Esta mejora se realizará en la clase **User** y consistirá en la implementación de un método que permite obtener el nombre del usuario en mayúsculas. Una vez terminada la mejora, se deberá comprobar que pasa todos las pruebas suministradas (clase **UserTest**).
