@@ -15,7 +15,7 @@ En la actualidad, el proyecto consta de cuatro clases:
 
 ## **Mejoras a realizar**
 
-**Feature #01**
+**[Feature #01](https://github.com/fersousajr/IWVG.SwC.FernandoSousa/wiki/Feature%2301)**
 
 Esta mejora se realizará en la clase **DecimalCollection** 
 Consistirá en la implementación de un método que devuelva la media ponderada de los números decimales que componen en ese momento la colección.
