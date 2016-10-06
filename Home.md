@@ -17,12 +17,12 @@ En la actualidad, el proyecto consta de cuatro clases:
 
 **[Feature #01 - DecimalCollection](https://github.com/fersousajr/IWVG.SwC.FernandoSousa/wiki/Feature%2301)**
 
-**[Feature #02](https://github.com/fersousajr/IWVG.SwC.FernandoSousa/wiki/Feature-%2302)**
+**[Feature #02 - Point](https://github.com/fersousajr/IWVG.SwC.FernandoSousa/wiki/Feature-%2302)**
 
-**Feature #03**
+**[Feature #03 - Fraction](https://github.com/fersousajr/IWVG.SwC.FernandoSousa/wiki/Feature-%2303)**
 
-**Feature #04**
+**[Feature #04 - Fraction](https://github.com/fersousajr/IWVG.SwC.FernandoSousa/wiki/Feature-%2304)**
 
-**Feature #05**
+**[Feature #05 - Fraction](https://github.com/fersousajr/IWVG.SwC.FernandoSousa/wiki/Feature-%2305)**
 
-**Feature #06**
+**[Feature #06 - User](https://github.com/fersousajr/IWVG.SwC.FernandoSousa/wiki/Feature-%2306)**
